@@ -55,3 +55,66 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+
+# ==========================================
+# JetBrains Rider & WebStorm Specific
+# ==========================================
+.idea/
+*.sln.iml
+.sln.DotSettings.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# MacOS & Linux System Files (MacBook Pro için şart)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.Trashes
+~*
+
+# ==========================================
+# Containers & Local DevOps (Docker & OrbStack/Podman)
+# ==========================================
+.dockerignore
+# Eğer local container loglarını veya datalarını proje içinde tutuyorsan:
+docker-compose.override.yml
+*.log
+
+# ==========================================
+# Local Secret & Configuration (Hassas Veriler)
+# ==========================================
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+
+# ==========================================
+# Modern .NET, Ef Core & Local DB
+# ==========================================
+.vs/
+_ReSharper.*/
+*.usersecrets
+*.db
+*.db-shm
+*.db-wal
+.ionide/
+
+# ==========================================
+# Frontend / Node (Eğer Web projesinde React/TS varsa)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+dist/
+out/

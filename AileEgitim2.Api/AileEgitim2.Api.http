@@ -1,0 +1,6 @@
+@AileEgitim2.Api_HostAddress = http://localhost:5058
+
+GET {{AileEgitim2.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
